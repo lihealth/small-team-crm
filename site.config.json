@@ -33,10 +33,10 @@
       "en": "2026 CRM buyer season",
       "zh": "2026 CRM 选型季"
     },
-    "startDate": "2026-01-01",
-    "endDate": "2026-12-31",
-    "newsGenerationStart": "2026-01-01",
-    "newsGenerationEnd": "2026-12-31"
+    "startDate": "2026-06-07",
+    "endDate": "2026-09-07",
+    "newsGenerationStart": "2026-06-07",
+    "newsGenerationEnd": "2026-09-07"
   },
   "content": {
     "news": {
