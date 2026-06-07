@@ -1,0 +1,116 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-06-07",
+  "compares": [
+    {
+      "slug": "hubspot-crm-vs-pipedrive",
+      "left": "hubspot-crm",
+      "right": "pipedrive",
+      "priority": 1,
+      "title_en": "HubSpot CRM vs Pipedrive (2026): which fits a 5-person sales team?",
+      "title_zh": "HubSpot CRM vs Pipedrive（2026）：5 人销售团队怎么选？",
+      "verdict_en": "Choose HubSpot if you need a free start and may add inbound marketing later. Choose Pipedrive if your team only cares about deal stages, calls, and follow-ups — and will pay from day one.",
+      "verdict_zh": "需要免费起步、未来可能做 inbound 营销选 HubSpot；只关心管道/跟进、愿意付费选 Pipedrive。",
+      "persona": "5-person B2B sales team, mixed inbound + outbound",
+      "matrix": {
+        "freeTier": { "left": true, "right": false, "winner": "left" },
+        "pipelineUx": { "winner": "right" },
+        "marketingAddons": { "winner": "left" },
+        "mobileSales": { "winner": "right" },
+        "totalCostAt5Seats": { "winner": "right", "note_en": "Verify current list pricing" }
+      }
+    },
+    {
+      "slug": "pipedrive-vs-zoho-crm",
+      "left": "pipedrive",
+      "right": "zoho-crm",
+      "priority": 2,
+      "title_en": "Pipedrive vs Zoho CRM: pipeline purist or value suite?",
+      "title_zh": "Pipedrive vs Zoho CRM：要管道体验还是性价比套件？",
+      "verdict_en": "Pipedrive wins on sales UX; Zoho wins on price, free tier, and bundling with finance/support.",
+      "verdict_zh": "Pipedrive 胜在销售体验；Zoho 胜在价格、免费层与套件捆绑。",
+      "persona": "Budget-conscious team of 3–8",
+      "matrix": {
+        "freeTier": { "left": false, "right": true, "winner": "right" },
+        "pipelineUx": { "winner": "left" },
+        "automationDepth": { "winner": "right" },
+        "easeOfAdmin": { "winner": "left" }
+      }
+    },
+    {
+      "slug": "hubspot-crm-vs-zoho-crm",
+      "left": "hubspot-crm",
+      "right": "zoho-crm",
+      "priority": 3,
+      "title_en": "HubSpot vs Zoho CRM for startups: free CRM showdown",
+      "title_zh": "创业团队免费 CRM 对决：HubSpot vs Zoho",
+      "verdict_en": "Both offer free entry — HubSpot for cleaner onboarding and content tools; Zoho for tighter budgets and all-in-one Zoho stack.",
+      "verdict_zh": "两者都能免费起步：HubSpot 上手与内容工具更顺；Zoho 更适合预算紧、已有 Zoho 生态。",
+      "persona": "Founder-led, 1–5 users, pre-revenue to seed",
+      "matrix": {
+        "freeTier": { "winner": "tie" },
+        "onboarding": { "winner": "left" },
+        "longTermCost": { "winner": "right" },
+        "integrationMarketplace": { "winner": "left" }
+      }
+    },
+    {
+      "slug": "copper-vs-hubspot-crm",
+      "left": "copper",
+      "right": "hubspot-crm",
+      "priority": 4,
+      "title_en": "Copper vs HubSpot: Google Workspace team CRM guide",
+      "title_zh": "Copper vs HubSpot：Google Workspace 团队 CRM 指南",
+      "verdict_en": "Copper if Gmail is your office. HubSpot if you need marketing automation, forms, and a broader GTM stack.",
+      "verdict_zh": "日常在 Gmail 选 Copper；需要表单/营销自动化选 HubSpot。",
+      "persona": "Google Workspace native, agency or SMB",
+      "matrix": {
+        "gmailNative": { "winner": "left" },
+        "marketingHub": { "winner": "right" },
+        "adminOverhead": { "winner": "left" },
+        "freeTier": { "winner": "right" }
+      }
+    },
+    {
+      "slug": "close-vs-pipedrive",
+      "left": "close",
+      "right": "pipedrive",
+      "priority": 5,
+      "title_en": "Close vs Pipedrive for outbound SDR teams",
+      "title_zh": "外呼型 SDR 团队：Close vs Pipedrive",
+      "verdict_en": "Close when calling and sequences are the job. Pipedrive when you need a lighter, visual CRM without all-in-one dialer pricing.",
+      "verdict_zh": "以电话+序列为核心选 Close；要轻量可视化 CRM 选 Pipedrive。",
+      "persona": "Outbound SDR team, 3–10 reps",
+      "matrix": {
+        "builtInDialer": { "winner": "left" },
+        "priceAt5Seats": { "winner": "right" },
+        "pipelineUx": { "winner": "right" },
+        "callWorkflow": { "winner": "left" }
+      }
+    },
+    {
+      "slug": "freshsales-vs-hubspot-crm",
+      "left": "freshsales",
+      "right": "hubspot-crm",
+      "priority": 6,
+      "title_en": "Freshsales vs HubSpot CRM: AI scoring vs inbound suite",
+      "title_zh": "Freshsales vs HubSpot：AI 线索评分 vs inbound 套件",
+      "verdict_en": "Freshsales for phone-centric SMBs that may add Freshdesk. HubSpot for content/inbound-led growth.",
+      "verdict_zh": "电话销售为主、可能叠加客服选 Freshsales；内容/inbound 增长选 HubSpot。",
+      "persona": "SMB with inside sales + support overlap",
+      "matrix": {
+        "builtInPhone": { "winner": "left" },
+        "inboundMarketing": { "winner": "right" },
+        "supportSuitePath": { "winner": "left" },
+        "freeTierDepth": { "winner": "right" }
+      }
+    }
+  ],
+  "launch_backlog": [
+    { "slug": "monday-crm-vs-pipedrive", "left": "monday-crm", "right": "pipedrive" },
+    { "slug": "less-annoying-crm-vs-capsule-crm", "left": "less-annoying-crm", "right": "capsule-crm" },
+    { "slug": "attio-vs-hubspot-crm", "left": "attio", "right": "hubspot-crm" },
+    { "slug": "folk-vs-pipedrive", "left": "folk", "right": "pipedrive" },
+    { "slug": "salesforce-essentials-vs-hubspot-crm", "left": "salesforce-essentials", "right": "hubspot-crm" }
+  ]
+}

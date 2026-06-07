@@ -1,0 +1,159 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://wc2026guides.com/schemas/site.config.schema.json",
+  "title": "Vertical fan site configuration",
+  "description": "Single source of truth per site instance. Clone for new niches; keep packages/site-core shared in monorepo.",
+  "type": "object",
+  "required": ["id", "vertical", "brand", "i18n", "content"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$",
+      "description": "Unique site slug, e.g. wc2026, epl-2025"
+    },
+    "vertical": {
+      "type": "string",
+      "enum": ["sports-event", "sports-league", "travel-visa", "saas-compare", "local-events", "custom"],
+      "description": "Drives AI prompts and module defaults"
+    },
+    "brand": {
+      "type": "object",
+      "required": ["name", "domain"],
+      "properties": {
+        "name": { "$ref": "#/$defs/localeStrings" },
+        "tagline": { "$ref": "#/$defs/localeStringsOptional" },
+        "description": { "$ref": "#/$defs/localeStringsOptional" },
+        "domain": { "type": "string" },
+        "contactEmailEnv": { "type": "string", "default": "NEXT_PUBLIC_CONTACT_EMAIL" }
+      }
+    },
+    "i18n": {
+      "type": "object",
+      "required": ["defaultLocale", "locales"],
+      "properties": {
+        "defaultLocale": { "type": "string" },
+        "locales": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+        "expandedLocales": { "type": "array", "items": { "type": "string" } },
+        "playerProfileLocales": { "type": "array", "items": { "type": "string" } },
+        "contentTimezone": { "type": "string", "default": "Asia/Shanghai" }
+      }
+    },
+    "event": {
+      "type": "object",
+      "description": "Time-bounded verticals (tournaments, seasons). Omit for evergreen niches.",
+      "properties": {
+        "name": { "$ref": "#/$defs/localeStringsOptional" },
+        "startDate": { "type": "string", "format": "date" },
+        "endDate": { "type": "string", "format": "date" },
+        "newsGenerationStart": { "type": "string", "format": "date" },
+        "newsGenerationEnd": { "type": "string", "format": "date" }
+      }
+    },
+    "content": {
+      "type": "object",
+      "required": ["modules"],
+      "properties": {
+        "news": {
+          "type": "object",
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "articlesPerDay": { "type": "integer", "minimum": 1, "maximum": 10 },
+            "categories": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": ["guide", "broadcast", "preview", "recap", "analysis"]
+              }
+            },
+            "aiContext": { "type": "string", "description": "Extra prompt context for daily news generator" }
+          }
+        },
+        "modules": {
+          "type": "object",
+          "properties": {
+            "matches": { "type": "boolean" },
+            "groups": { "type": "boolean" },
+            "teams": { "type": "boolean" },
+            "stars": { "type": "boolean" },
+            "news": { "type": "boolean" },
+            "guide": { "type": "boolean" },
+            "articles": { "type": "boolean" },
+            "faq": { "type": "boolean" },
+            "knockout": { "type": "boolean" },
+            "predictions": { "type": "boolean" }
+          }
+        }
+      }
+    },
+    "monetization": {
+      "type": "object",
+      "properties": {
+        "adsense": {
+          "type": "object",
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "clientIdEnv": { "type": "string" }
+          }
+        },
+        "affiliate": {
+          "type": "object",
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "networks": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    },
+    "ai": {
+      "type": "object",
+      "properties": {
+        "provider": { "type": "string", "enum": ["deepseek", "openai", "anthropic"] },
+        "apiKeyEnv": { "type": "string", "default": "DEEPSEEK_API_KEY" },
+        "modelEnv": { "type": "string", "default": "DEEPSEEK_MODEL" },
+        "baseUrlEnv": { "type": "string", "default": "DEEPSEEK_BASE_URL" }
+      }
+    },
+    "data": {
+      "type": "object",
+      "properties": {
+        "matchesFile": { "type": "string" },
+        "teamsFile": { "type": "string" },
+        "groupsFile": { "type": "string" },
+        "venuesFile": { "type": "string" },
+        "newsGeneratedFile": { "type": "string" },
+        "newsI18nFile": { "type": "string" }
+      }
+    },
+    "deploy": {
+      "type": "object",
+      "properties": {
+        "siteUrlEnv": { "type": "string", "default": "NEXT_PUBLIC_SITE_URL" },
+        "revalidateSecretEnv": { "type": "string", "default": "REVALIDATE_SECRET" },
+        "vercelProject": { "type": "string" }
+      }
+    }
+  },
+  "$defs": {
+    "localeStrings": {
+      "type": "object",
+      "required": ["en"],
+      "properties": {
+        "en": { "type": "string" },
+        "zh": { "type": "string" },
+        "zh-Hant": { "type": "string" }
+      },
+      "additionalProperties": { "type": "string" }
+    },
+    "localeStringsOptional": {
+      "type": "object",
+      "properties": {
+        "en": { "type": "string" },
+        "zh": { "type": "string" },
+        "zh-Hant": { "type": "string" }
+      },
+      "additionalProperties": { "type": "string" }
+    }
+  }
+}

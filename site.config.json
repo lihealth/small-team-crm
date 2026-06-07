@@ -1,0 +1,88 @@
+{
+  "$schema": "./site.config.schema.json",
+  "id": "small-team-crm",
+  "vertical": "saas-compare",
+  "brand": {
+    "name": {
+      "en": "Small Team CRM Compare",
+      "zh": "小团队 CRM 对比站",
+      "zh-Hant": "小團隊 CRM 對比站"
+    },
+    "tagline": {
+      "en": "Honest CRM picks for teams of 2–20",
+      "zh": "2–20 人团队选型，价格与功能一目了然",
+      "zh-Hant": "2–20 人團隊選型，價格與功能一目了然"
+    },
+    "description": {
+      "en": "Side-by-side CRM comparisons, pricing snapshots and buyer guides for startups and small sales teams. Affiliate disclosures apply; not affiliated with any vendor.",
+      "zh": "面向创业团队与小销售组的 CRM 对比、价格快照与选购指南。含联盟披露；与各厂商无隶属关系。",
+      "zh-Hant": "面向創業團隊與小銷售組的 CRM 對比、價格快照與選購指南。含聯盟披露；與各廠商無隸屬關係。"
+    },
+    "domain": "smallteamcrm.com",
+    "contactEmailEnv": "NEXT_PUBLIC_CONTACT_EMAIL"
+  },
+  "i18n": {
+    "defaultLocale": "en",
+    "locales": ["en", "zh", "zh-Hant"],
+    "expandedLocales": [],
+    "playerProfileLocales": [],
+    "contentTimezone": "America/New_York"
+  },
+  "event": {
+    "name": {
+      "en": "2026 CRM buyer season",
+      "zh": "2026 CRM 选型季"
+    },
+    "startDate": "2026-01-01",
+    "endDate": "2026-12-31",
+    "newsGenerationStart": "2026-01-01",
+    "newsGenerationEnd": "2026-12-31"
+  },
+  "content": {
+    "news": {
+      "enabled": true,
+      "articlesPerDay": 2,
+      "categories": ["guide", "preview", "analysis", "recap"],
+      "aiContext": "SaaS comparison site focused on CRM for teams of 2–20 (startups, agencies, local sales). NEVER invent pricing, seat limits, or integrations — if unsure, write a scenario guide instead of fake product news. Always cite 'verify on official pricing page' for numbers. Required affiliate disclosure in last paragraph. Internal links: /products/{slug}, /compare/{a}-vs-{b}, /guides/how-to-choose-crm, /faq, /category/crm. Target personas: founder-led sales, 5-person SDR team, Google Workspace shops, HubSpot migrants."
+    },
+    "modules": {
+      "matches": false,
+      "groups": false,
+      "teams": true,
+      "stars": false,
+      "news": true,
+      "guide": true,
+      "articles": true,
+      "faq": true,
+      "knockout": false,
+      "predictions": false
+    }
+  },
+  "monetization": {
+    "adsense": {
+      "enabled": false,
+      "clientIdEnv": "NEXT_PUBLIC_ADSENSE_CLIENT"
+    },
+    "affiliate": {
+      "enabled": true,
+      "networks": ["partnerstack", "impact", "vendor-direct"]
+    }
+  },
+  "ai": {
+    "provider": "deepseek",
+    "apiKeyEnv": "DEEPSEEK_API_KEY",
+    "modelEnv": "DEEPSEEK_MODEL",
+    "baseUrlEnv": "DEEPSEEK_BASE_URL"
+  },
+  "data": {
+    "productsFile": "data/products.json",
+    "comparesFile": "data/compares.json",
+    "newsGeneratedFile": "data/news-articles-generated.json",
+    "newsI18nFile": "data/i18n/news.json"
+  },
+  "deploy": {
+    "siteUrlEnv": "NEXT_PUBLIC_SITE_URL",
+    "revalidateSecretEnv": "REVALIDATE_SECRET",
+    "vercelProject": "small-team-crm"
+  }
+}

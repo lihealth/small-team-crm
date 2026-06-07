@@ -1,0 +1,47 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CRM product record (maps to /products/[slug])",
+  "type": "object",
+  "required": ["slug", "name", "category", "website", "pricing", "features", "bestFor", "lastVerifiedAt"],
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "name": { "type": "string" },
+    "category": { "type": "string", "enum": ["crm", "sales-engagement", "workspace-crm"] },
+    "website": { "type": "string", "format": "uri" },
+    "affiliateProgram": { "type": "string", "description": "partnerstack | impact | direct | none" },
+    "affiliateUrl": { "type": "string" },
+    "pricing": {
+      "type": "object",
+      "properties": {
+        "freeTier": { "type": "boolean" },
+        "paidFromUsdPerSeatMonth": { "type": ["number", "null"] },
+        "notes_en": { "type": "string" },
+        "notes_zh": { "type": "string" },
+        "pricingPageUrl": { "type": "string" }
+      }
+    },
+    "features": {
+      "type": "object",
+      "properties": {
+        "pipeline": { "type": "boolean" },
+        "emailSync": { "type": "boolean" },
+        "calling": { "type": "boolean" },
+        "automation": { "type": "string", "enum": ["basic", "advanced", "enterprise"] },
+        "reporting": { "type": "string", "enum": ["basic", "advanced"] },
+        "mobileApp": { "type": "boolean" },
+        "api": { "type": "boolean" },
+        "sso": { "type": "boolean" },
+        "gdprTools": { "type": "boolean" }
+      }
+    },
+    "integrations": { "type": "array", "items": { "type": "string" } },
+    "bestFor": { "type": "array", "items": { "type": "string" } },
+    "pros_en": { "type": "array", "items": { "type": "string" } },
+    "cons_en": { "type": "array", "items": { "type": "string" } },
+    "pros_zh": { "type": "array", "items": { "type": "string" } },
+    "cons_zh": { "type": "array", "items": { "type": "string" } },
+    "summary_en": { "type": "string" },
+    "summary_zh": { "type": "string" },
+    "lastVerifiedAt": { "type": "string", "format": "date" }
+  }
+}
