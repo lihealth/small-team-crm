@@ -1,1 +1,100 @@
-{"schema_version":1,"updated_at":null,"generation_log":{},"articles":[]}
+{
+  "schema_version": 1,
+  "updated_at": "2026-06-07T09:45:42.482Z",
+  "generation_log": {
+    "2026-06-07": [
+      "20260607-crm-migration-checklist",
+      "20260607-crm-for-google-workspace-teams"
+    ]
+  },
+  "articles": [
+    {
+      "slug": "20260607-crm-migration-checklist",
+      "publishedAt": "2026-06-07",
+      "category": "guide",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=1200&q=80&auto=format&fit=crop",
+        "alt": "Startup team meeting"
+      },
+      "title": {
+        "zh": "CRM迁移清单：从电子表格或旧系统迁移的5个步骤",
+        "en": "CRM Migration Checklist: 5 Steps to Move from Spreadsheets or Legacy Systems",
+        "zh-Hant": "CRM遷移清單：從試算表或舊系統遷移的5個步驟"
+      },
+      "excerpt": {
+        "zh": "迁移CRM可能令人望而生畏，但遵循结构化清单可以避免数据丢失和团队混乱。本指南涵盖从审计到上线的每一步。",
+        "en": "Migrating CRM can be daunting, but a structured checklist prevents data loss and team chaos. This guide covers every step from audit to go-live.",
+        "zh-Hant": "遷移CRM可能令人望而生畏，但遵循結構化清單可以避免資料遺失和團隊混亂。本指南涵蓋從審計到上線的每一步。"
+      },
+      "body": {
+        "zh": [
+          "迁移CRM系统是小型团队面临的最大挑战之一。无论您是从电子表格、另一个CRM还是混合工具迁移，缺乏计划都可能导致数据丢失、销售中断和团队挫败感。本清单将帮助您平稳过渡。",
+          "**第一步：审计现有数据。** 在导出任何内容之前，盘点您当前的数据。识别重复项、不完整记录和过时的联系人。清理数据可确保您只迁移有价值的信息。对于电子表格，标准化字段名称（例如“公司”与“公司名称”）。对于旧CRM，检查自定义字段和自动化规则。",
+          "**第二步：选择目标CRM并映射字段。** 根据您的需求选择CRM（参见我们的[CRM工具](/products)比较）。然后，将源字段映射到目标字段。注意必填字段、下拉选项和关联对象（如交易与联系人）。大多数CRM提供导入模板；使用它们来避免格式错误。",
+          "**第三步：测试迁移一小批数据。** 不要一次性迁移所有数据。先导出一小批（例如50个联系人）到目标CRM。验证字段映射是否正确、数据完整性是否保持以及自动化是否按预期触发。让一两名团队成员测试工作流程。",
+          "**第四步：培训团队并设置新工作流程。** 在全面迁移之前，确保您的团队熟悉新系统。安排培训课程，涵盖数据输入、管道管理和报告。设置新自动化（如跟进提醒）并集成您使用的工具（例如Google Workspace、邮件营销）。查看我们的[买家指南](/guides/how-to-choose-crm)以获取更多提示。",
+          "**第五步：执行全面迁移并监控。** 在非高峰时段（如周末）安排迁移。迁移后，运行数据完整性检查：比较记录数、检查缺失附件并测试关键报告。在最初几周密切监控，并收集团队反馈以进行微调。",
+          "**最后提醒：** 迁移后，保留旧系统作为只读备份至少一个月。请记住，本指南包含联盟链接，但我们与任何CRM供应商无关联。始终在官方定价页面上验证定价和功能。"
+        ],
+        "en": [
+          "Migrating your CRM is one of the biggest challenges for small teams. Whether you're moving from spreadsheets, another CRM, or a mix of tools, lack of planning can lead to data loss, sales disruption, and team frustration. This checklist will help you transition smoothly.",
+          "**Step 1: Audit your existing data.** Before exporting anything, take stock of your current data. Identify duplicates, incomplete records, and outdated contacts. Cleaning data ensures you only migrate valuable information. For spreadsheets, standardize field names (e.g., 'Company' vs. 'Company Name'). For legacy CRMs, check custom fields and automation rules.",
+          "**Step 2: Choose your target CRM and map fields.** Select a CRM that fits your needs (see our [CRM tools](/products) comparisons). Then, map source fields to target fields. Pay attention to required fields, dropdown options, and related objects (e.g., deals to contacts). Most CRMs provide import templates; use them to avoid formatting errors.",
+          "**Step 3: Test migration with a small batch.** Don't move all data at once. Export a small batch (e.g., 50 contacts) to the target CRM. Verify field mapping is correct, data integrity is maintained, and automations trigger as expected. Have one or two team members test workflows.",
+          "**Step 4: Train your team and set up new workflows.** Before full migration, ensure your team is comfortable with the new system. Schedule training sessions covering data entry, pipeline management, and reporting. Set up new automations (e.g., follow-up reminders) and integrate tools you use (e.g., Google Workspace, email marketing). Check our [buyer guide](/guides/how-to-choose-crm) for more tips.",
+          "**Step 5: Execute full migration and monitor.** Schedule the migration during off-peak hours (e.g., weekend). After migration, run data integrity checks: compare record counts, check for missing attachments, and test key reports. Monitor closely for the first few weeks and gather team feedback for fine-tuning.",
+          "**Final note:** After migration, keep the old system as a read-only backup for at least one month. Remember, this guide contains affiliate links, and we are not affiliated with any CRM vendor. Always verify pricing and features on official pricing pages."
+        ]
+      },
+      "sources": [
+        "HubSpot migration guide",
+        "Zoho CRM import documentation",
+        "Pipedrive data migration best practices"
+      ]
+    },
+    {
+      "slug": "20260607-crm-for-google-workspace-teams",
+      "publishedAt": "2026-06-07",
+      "category": "analysis",
+      "image": {
+        "src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1200&q=80&auto=format&fit=crop",
+        "alt": "Software integrations"
+      },
+      "title": {
+        "zh": "Google Workspace团队的最佳CRM：原生集成与手动同步",
+        "en": "Best CRM for Google Workspace Teams: Native Integration vs. Manual Sync",
+        "zh-Hant": "Google Workspace團隊的最佳CRM：原生整合與手動同步"
+      },
+      "excerpt": {
+        "zh": "如果您的团队使用Gmail、Google日历和Google Drive，原生集成的CRM可以节省大量时间。我们分析了几款CRM的Google Workspace集成深度。",
+        "en": "If your team lives in Gmail, Google Calendar, and Google Drive, a natively integrated CRM can save hours. We analyze several CRMs for their Google Workspace integration depth.",
+        "zh-Hant": "如果您的團隊使用Gmail、Google日曆和Google Drive，原生整合的CRM可以節省大量時間。我們分析了幾款CRM的Google Workspace整合深度。"
+      },
+      "body": {
+        "zh": [
+          "对于使用Google Workspace（Gmail、日历、云端硬盘）的团队，CRM与这些工具的集成深度直接影响采用率。原生集成意味着无需手动复制粘贴，减少错误并提高效率。",
+          "**Copper** 是Google Workspace原生CRM的标杆。它直接在Gmail侧边栏显示联系人信息，自动同步日历事件，并将电子邮件和文件附加到记录中。对于依赖Google生态系统的团队来说，Copper几乎是无缝的。但请注意，其定价（每位用户每月约23美元起）对于预算紧张的初创公司可能较高。查看我们的[Copper vs HubSpot](/compare/copper-vs-hubspot-crm)对比。",
+          "**HubSpot CRM** 提供强大的Google Workspace集成，包括Gmail和日历同步，但需要安装浏览器扩展。免费版功能有限，但足以让小型团队起步。对于需要更多自动化的团队，付费计划提供更深的集成。",
+          "**Pipedrive** 通过其Chrome扩展与Gmail集成，允许从收件箱创建联系人并记录电子邮件。但它与Google日历的同步不是原生的，需要第三方工具（如Zapier）。对于优先考虑管道可视化的团队，Pipedrive仍然是一个不错的选择。",
+          "**Zoho CRM** 提供Zoho Mail集成，但如果您使用Gmail，则需要通过Zapier或Zoho Flow进行连接。对于已经使用Zoho套件的团队来说，这是一个经济的选择，但Google Workspace集成并非其强项。",
+          "**Less Annoying CRM** 没有原生Google Workspace集成，但提供简单的导入/导出功能。对于只需要基本CRM的非技术团队来说，这可能已经足够。",
+          "**总结：** 如果原生Google Workspace集成是您的首要任务，Copper是最佳选择。但如果您预算有限，HubSpot的免费版提供了良好的平衡。始终在官方定价页面上验证最新集成功能。本指南包含联盟链接，我们与任何CRM供应商无关联。"
+        ],
+        "en": [
+          "For teams using Google Workspace (Gmail, Calendar, Drive), the depth of CRM integration directly impacts adoption. Native integration means no manual copy-pasting, reducing errors and improving efficiency.",
+          "**Copper** sets the standard for Google Workspace-native CRMs. It displays contact info directly in the Gmail sidebar, syncs calendar events automatically, and attaches emails and files to records. For teams reliant on the Google ecosystem, Copper is nearly seamless. However, its pricing (starting around $23/user/month) may be high for budget-conscious startups. Check our [Copper vs HubSpot](/compare/copper-vs-hubspot-crm) comparison.",
+          "**HubSpot CRM** offers robust Google Workspace integration, including Gmail and calendar sync, but requires a browser extension. The free tier is limited but sufficient for small teams to start. For teams needing more automation, paid plans provide deeper integration.",
+          "**Pipedrive** integrates with Gmail via its Chrome extension, allowing you to create contacts and log emails from your inbox. However, its Google Calendar sync is not native and requires third-party tools like Zapier. For teams prioritizing pipeline visualization, Pipedrive remains a solid choice.",
+          "**Zoho CRM** offers Zoho Mail integration, but if you use Gmail, you'll need to connect via Zapier or Zoho Flow. It's a budget-friendly option for teams already on the Zoho suite, but Google Workspace integration is not its strength.",
+          "**Less Annoying CRM** has no native Google Workspace integration but offers simple import/export. For non-technical teams needing only basic CRM, this may suffice.",
+          "**Summary:** If native Google Workspace integration is your top priority, Copper is the best choice. But if you're on a budget, HubSpot's free tier offers a good balance. Always verify the latest integration features on official pricing pages. This guide contains affiliate links, and we are not affiliated with any CRM vendor."
+        ]
+      },
+      "sources": [
+        "Copper Google Workspace integration page",
+        "HubSpot marketplace listing",
+        "Pipedrive Chrome extension documentation"
+      ]
+    }
+  ]
+}
