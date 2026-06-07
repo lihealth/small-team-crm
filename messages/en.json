@@ -1,0 +1,153 @@
+{
+  "Site": {
+    "nameEn": "Small Team CRM Compare",
+    "nameZh": "小团队 CRM 对比站",
+    "nameZhHant": "小團隊 CRM 對比站",
+    "titleTemplate": "CRM for teams of 2–20",
+    "description": "Side-by-side CRM comparisons, pricing snapshots and buyer guides for startups and small sales teams.",
+    "mainNav": "Main navigation",
+    "menu": "Menu"
+  },
+  "Nav": {
+    "home": "Home",
+    "products": "CRM tools",
+    "compare": "Compare",
+    "news": "News",
+    "guide": "Buyer guide",
+    "faq": "FAQ"
+  },
+  "Footer": {
+    "disclaimer": "Not affiliated with any CRM vendor. Pricing may change — verify on official sites.",
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "affiliate": "Affiliate disclosure",
+    "copyright": "All rights reserved."
+  },
+  "Home": {
+    "metaTitle": "Best CRM for small teams (2026)",
+    "metaDescription": "Compare HubSpot, Pipedrive, Zoho and 9 more CRMs for teams of 2–20.",
+    "heroTitle": "Pick the right CRM for your small team",
+    "heroDesc": "Honest comparisons for 2–20 person sales teams — pricing, pipelines, free tiers and real trade-offs.",
+    "ctaGuide": "How to choose a CRM",
+    "ctaProducts": "Browse all CRMs",
+    "featuredCompare": "Popular comparisons",
+    "allProducts": "All CRM tools",
+    "freeTier": "Free tier",
+    "fromPrice": "Paid from",
+    "verified": "Verified",
+    "newsTitle": "Latest guides",
+    "newsDesc": "Daily CRM buyer tips for small teams.",
+    "newsCta": "All news"
+  },
+  "News": {
+    "metaTitle": "CRM news & buyer guides",
+    "metaDescription": "Daily guides and analysis for small-team CRM buyers.",
+    "title": "News & guides",
+    "description": "Scenario guides, pricing checklists and comparison refreshers — not vendor press releases.",
+    "disclaimer": "Not affiliated with CRM vendors. Verify pricing on official sites. Some links may be affiliate links.",
+    "empty": "Articles will appear here once daily generation runs.",
+    "readMore": "Read article",
+    "backToList": "Back to news",
+    "sources": "Sources",
+    "notFound": "Article not found",
+    "category": {
+      "guide": "Guide",
+      "preview": "Preview",
+      "analysis": "Analysis",
+      "recap": "Recap"
+    }
+  },
+  "Products": {
+    "metaTitle": "CRM tools for small teams",
+    "metaDescription": "12 CRM products compared for startups and SMB sales teams.",
+    "title": "CRM tools",
+    "desc": "12 products reviewed for teams of 2–20. Click for pricing, pros/cons and official links.",
+    "pricing": "Pricing",
+    "features": "Features",
+    "integrations": "Integrations",
+    "bestFor": "Best for",
+    "pros": "Pros",
+    "cons": "Cons",
+    "visitOfficial": "Visit official site",
+    "lastVerified": "Last verified",
+    "affiliateNote": "We may earn a commission if you sign up via our links.",
+    "pipeline": "Pipeline",
+    "emailSync": "Email sync",
+    "calling": "Built-in calling",
+    "mobileApp": "Mobile app",
+    "api": "API",
+    "sso": "SSO",
+    "automation": "Automation"
+  },
+  "Compare": {
+    "metaTitle": "CRM comparisons",
+    "metaDescription": "HubSpot vs Pipedrive and more head-to-head CRM comparisons.",
+    "title": "CRM comparisons",
+    "desc": "Head-to-head picks for common small-team scenarios.",
+    "verdict": "Our verdict",
+    "persona": "Best for",
+    "matrix": "Quick matrix",
+    "readMore": "Read comparison",
+    "winner": "Edge",
+    "tie": "Tie",
+    "left": "Left",
+    "right": "Right"
+  },
+  "Guide": {
+    "metaTitle": "How to choose a CRM for a small team",
+    "metaDescription": "Seven-step CRM buyer guide for teams of 2–20.",
+    "title": "How to choose a CRM (2–20 people)",
+    "intro": "A practical checklist before you commit to HubSpot, Pipedrive, Zoho or any other CRM.",
+    "steps": [
+      "Define your motion: inbound, outbound calls, or relationship-led BD.",
+      "Count seats realistically — include founders and part-time sellers.",
+      "List must-have integrations (Gmail, Outlook, Slack, accounting).",
+      "Decide if you need a free tier or can pay from day one.",
+      "Run a 14-day trial with real deals, not dummy data.",
+      "Check export and GDPR before you import customer lists.",
+      "Plan upgrade triggers: marketing hub, support desk, dialer."
+    ],
+    "disclaimer": "This is educational content, not vendor advice. Confirm pricing on official sites."
+  },
+  "Faq": {
+    "metaTitle": "CRM FAQ for small teams",
+    "metaDescription": "Common questions about CRM pricing, free tiers and migrations.",
+    "title": "FAQ",
+    "items": [
+      {
+        "q": "What is the best free CRM for a startup?",
+        "a": "HubSpot CRM and Zoho CRM are the most cited free starting points — but limits differ. HubSpot is stronger for inbound; Zoho for tight budgets. See our HubSpot vs Zoho comparison."
+      },
+      {
+        "q": "How much does CRM cost for 5 people?",
+        "a": "Paid per-seat tools often run $12–25/user/month at entry tiers; all-in-one outbound tools like Close start higher. Multiply seats × 12 for a rough annual budget."
+      },
+      {
+        "q": "Pipedrive vs HubSpot for a 5-person team?",
+        "a": "HubSpot if you want free start and marketing later; Pipedrive if the team lives in deal stages and follow-ups. Read our dedicated comparison page."
+      },
+      {
+        "q": "Do I need CRM if we use Google Sheets?",
+        "a": "Sheets work until multiple people update deals daily, you need activity history, or you miss follow-ups. That is usually the switch trigger."
+      },
+      {
+        "q": "Are compare links affiliate links?",
+        "a": "Some may be. We label affiliate relationships on our disclosure page and only recommend tools we would shortlist for small teams."
+      }
+    ]
+  },
+  "Legal": {
+    "affiliateTitle": "Affiliate disclosure",
+    "affiliateBody": "Small Team CRM Compare may earn commissions when you sign up for CRM products through links on this site. This does not change our comparison methodology. We do not accept payment for higher rankings.",
+    "aboutTitle": "About",
+    "aboutBody": "Independent buyer guides for CRM tools used by teams of 2–20. We are not affiliated with HubSpot, Salesforce, Pipedrive or other vendors listed.",
+    "privacyTitle": "Privacy",
+    "privacyBody": "We use privacy-friendly analytics only with consent. Contact email is used solely to respond to inquiries. See cookie banner for details.",
+    "termsTitle": "Terms",
+    "termsBody": "Content is for informational purposes only. Verify pricing and features with vendors before purchase.",
+    "contactTitle": "Contact",
+    "contactBody": "Questions or corrections? Email us at the address on this page."
+  }
+}

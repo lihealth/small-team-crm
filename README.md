@@ -1,7 +1,8 @@
 # Small Team CRM Compare
 
-Independent vertical site: **CRM comparisons for teams of 2–20**.  
-Data + config first; Next.js app to be wired from [worldcup2026](https://github.com/lihealth/worldcup2026) site template.
+Independent vertical site: **CRM comparisons for teams of 2–20**.
+
+**Live stack:** Next.js 16 + next-intl + Tailwind 4. Data-driven product/compare pages with daily AI news generation.
 
 ## What's in this repo
 
@@ -11,8 +12,39 @@ Data + config first; Next.js app to be wired from [worldcup2026](https://github.
 | `data/products.json` | 12 CRM products |
 | `data/compares.json` | 6 launch compare pages + backlog |
 | `docs/CONTENT_CALENDAR.md` | 30 days × 2 articles |
+| `app/` | Next.js App Router (en / zh / zh-Hant) |
+| `scripts/generate-daily-news.mjs` | DeepSeek daily article pipeline |
 
-## Launch compare URLs (priority)
+## Local dev
+
+```bash
+npm install
+cp .env.example .env.local   # add DEEPSEEK_API_KEY for news generation
+npm run dev                  # http://localhost:3000/en
+npm run build
+```
+
+## Daily news
+
+```bash
+# Requires DEEPSEEK_API_KEY in .env.local or environment
+npm run news:generate
+NEWS_DATE=2026-06-08 FORCE=1 npm run news:generate
+DRY_RUN=1 npm run news:generate
+```
+
+GitHub Actions workflow `.github/workflows/daily-news.yml` runs at 13:00 UTC (≈ 09:00 US Eastern). Add `DEEPSEEK_API_KEY` to repository secrets.
+
+## Deploy (Vercel)
+
+1. Import `lihealth/small-team-crm` on Vercel
+2. Set environment variables:
+   - `NEXT_PUBLIC_SITE_URL` — production URL
+   - `NEXT_PUBLIC_CONTACT_EMAIL`
+   - `DEEPSEEK_API_KEY` — only if running news from Vercel (optional; prefer GitHub Actions)
+3. Deploy; root directory is the repo root (not a `web/` subfolder)
+
+## Launch compare URLs
 
 - `/compare/hubspot-crm-vs-pipedrive`
 - `/compare/pipedrive-vs-zoho-crm`
@@ -21,32 +53,11 @@ Data + config first; Next.js app to be wired from [worldcup2026](https://github.
 - `/compare/close-vs-pipedrive`
 - `/compare/freshsales-vs-hubspot-crm`
 
-## Next steps
+## Remaining launch tasks
 
-1. Push this repo to GitHub (see below).
-2. Fork or extract Next.js shell from `worldcup2026` → map `teams` to `/products/[slug]`.
-3. Deploy on Vercel; set `NEXT_PUBLIC_SITE_URL`, `DEEPSEEK_API_KEY`.
-4. Verify pricing on vendor sites; update `lastVerifiedAt` in `data/products.json`.
-5. Apply for affiliate programs (HubSpot, Pipedrive, Freshworks, Close).
-
-## GitHub setup
-
-Create an **empty** repository on GitHub (no README), then:
-
-```bash
-cd /Users/lihealth/Project/small-team-crm
-git remote add origin https://github.com/lihealth/small-team-crm.git
-git push -u origin main
-```
-
-Replace `lihealth/small-team-crm` with your org/name if different.
-
-## Secrets (Vercel / GitHub Actions)
-
-- `DEEPSEEK_API_KEY` — daily news generation
-- `NEXT_PUBLIC_SITE_URL` — production URL
-- `NEXT_PUBLIC_CONTACT_EMAIL` — contact page
-- `REVALIDATE_SECRET` — optional ISR webhook
+1. Verify pricing on vendor sites; update `lastVerifiedAt` in `data/products.json`
+2. Apply for affiliate programs (HubSpot, Pipedrive, Freshworks, Close)
+3. Add `DEEPSEEK_API_KEY` to GitHub repo secrets for daily news
 
 ## Disclaimer
 

@@ -1,0 +1,153 @@
+{
+  "Site": {
+    "nameEn": "Small Team CRM Compare",
+    "nameZh": "小团队 CRM 对比站",
+    "nameZhHant": "小團隊 CRM 對比站",
+    "titleTemplate": "2–20 人團隊 CRM 選型",
+    "description": "面向創業團隊與小銷售組的 CRM 對比、價格快照與選購指南。",
+    "mainNav": "主導航",
+    "menu": "選單"
+  },
+  "Nav": {
+    "home": "首頁",
+    "products": "CRM 工具",
+    "compare": "對比",
+    "news": "資訊",
+    "guide": "選購指南",
+    "faq": "常見問題"
+  },
+  "Footer": {
+    "disclaimer": "與各 CRM 廠商無隸屬關係。價格可能變動，請以官網為準。",
+    "about": "關於",
+    "contact": "聯絡",
+    "privacy": "隱私",
+    "terms": "條款",
+    "affiliate": "聯盟披露",
+    "copyright": "版權所有。"
+  },
+  "Home": {
+    "metaTitle": "小團隊最佳 CRM 對比（2026）",
+    "metaDescription": "對比 HubSpot、Pipedrive、Zoho 等 12 款適合 2–20 人團隊的 CRM。",
+    "heroTitle": "為小團隊選對 CRM",
+    "heroDesc": "面向 2–20 人銷售團隊的誠實對比——價格、管道、免費層與真實取捨。",
+    "ctaGuide": "如何選購 CRM",
+    "ctaProducts": "查看全部 CRM",
+    "featuredCompare": "熱門對比",
+    "allProducts": "全部 CRM 工具",
+    "freeTier": "免費層",
+    "fromPrice": "付費起價",
+    "verified": "核實日期",
+    "newsTitle": "最新指南",
+    "newsDesc": "面向小團隊的 CRM 選購與場景分析。",
+    "newsCta": "全部資訊"
+  },
+  "News": {
+    "metaTitle": "CRM 資訊與選購指南",
+    "metaDescription": "小團隊 CRM 每日指南與價格分析。",
+    "title": "資訊與指南",
+    "description": "場景指南、價格核對清單與對比更新——非廠商通稿。",
+    "disclaimer": "與各 CRM 廠商無隸屬關係。價格請以官網為準。部分連結可能為聯盟連結。",
+    "empty": "每日自動生成啟動後，文章將顯示在此。",
+    "readMore": "閱讀全文",
+    "backToList": "返回資訊列表",
+    "sources": "參考來源",
+    "notFound": "文章未找到",
+    "category": {
+      "guide": "指南",
+      "preview": "預覽",
+      "analysis": "分析",
+      "recap": "回顧"
+    }
+  },
+  "Products": {
+    "metaTitle": "小團隊 CRM 工具",
+    "metaDescription": "12 款 CRM 產品與價格、功能對比。",
+    "title": "CRM 工具",
+    "desc": "為 2–20 人團隊整理的 12 款產品，含價格、優缺點與官網連結。",
+    "pricing": "價格",
+    "features": "功能",
+    "integrations": "整合",
+    "bestFor": "最適合",
+    "pros": "優點",
+    "cons": "缺點",
+    "visitOfficial": "造訪官網",
+    "lastVerified": "最後核實",
+    "affiliateNote": "透過本站連結註冊我們可能獲得佣金。",
+    "pipeline": "銷售管道",
+    "emailSync": "郵件同步",
+    "calling": "內建外呼",
+    "mobileApp": "行動應用",
+    "api": "API",
+    "sso": "SSO",
+    "automation": "自動化"
+  },
+  "Compare": {
+    "metaTitle": "CRM 對比",
+    "metaDescription": "HubSpot vs Pipedrive 等一對一 CRM 對比。",
+    "title": "CRM 對比",
+    "desc": "常見小團隊場景的一對一選型結論。",
+    "verdict": "選型結論",
+    "persona": "適合場景",
+    "matrix": "速覽矩陣",
+    "readMore": "閱讀對比",
+    "winner": "優勢方",
+    "tie": "平局",
+    "left": "左側",
+    "right": "右側"
+  },
+  "Guide": {
+    "metaTitle": "小團隊如何選購 CRM",
+    "metaDescription": "2–20 人團隊 CRM 選購七步法。",
+    "title": "小團隊 CRM 選購指南（2–20 人）",
+    "intro": "在選定 HubSpot、Pipedrive、Zoho 或其他 CRM 之前，按此清單自檢。",
+    "steps": [
+      "明確銷售模式：inbound、外呼 outbound，還是關係型 BD。",
+      "如實統計席位數——包括創辦人和兼職銷售。",
+      "列出必備整合（Gmail、Outlook、Slack、財務軟體）。",
+      "判斷是否需要免費層，還是可從第一天付費。",
+      "用真實商機做 14 天試用，不要用假資料。",
+      "匯入客戶名單前確認匯出能力與 GDPR 條款。",
+      "規劃升級觸發點：行銷 Hub、客服工單、外呼撥號器等。"
+    ],
+    "disclaimer": "本文為教育性內容，非廠商建議。價格請以官網為準。"
+  },
+  "Faq": {
+    "metaTitle": "小團隊 CRM 常見問題",
+    "metaDescription": "CRM 價格、免費層與遷移常見問題。",
+    "title": "常見問題",
+    "items": [
+      {
+        "q": "創業團隊最好的免費 CRM 是哪款？",
+        "a": "HubSpot CRM 與 Zoho CRM 是最常被提及的免費起點，但限制不同。HubSpot 偏 inbound；Zoho 偏性價比。參見 HubSpot vs Zoho 對比頁。"
+      },
+      {
+        "q": "5 人團隊 CRM 一年大概多少錢？",
+        "a": "按席位付費工具入門檔常見 $12–25/人/月；Close 等一體化外呼工具起價更高。可按席位數×12 粗算年費。"
+      },
+      {
+        "q": "5 人團隊選 Pipedrive 還是 HubSpot？",
+        "a": "要免費起步且未來可能做行銷選 HubSpot；團隊日常圍繞階段與跟進選 Pipedrive。詳見專屬對比頁。"
+      },
+      {
+        "q": "已有 Google 試算表還需要 CRM 嗎？",
+        "a": "當多人每日更新商機、需要活動記錄或頻繁漏跟進時，就該考慮 CRM。"
+      },
+      {
+        "q": "對比頁連結是聯盟連結嗎？",
+        "a": "部分可能是。我們在聯盟披露頁說明，且不接受付費提高排名。"
+      }
+    ]
+  },
+  "Legal": {
+    "affiliateTitle": "聯盟披露",
+    "affiliateBody": "小團隊 CRM 對比站可能在你透過本站連結註冊 CRM 產品時獲得佣金。這不影響對比方法。我們不接受付費提高排名。",
+    "aboutTitle": "關於我們",
+    "aboutBody": "面向 2–20 人團隊的獨立 CRM 選購指南。與 HubSpot、Salesforce、Pipedrive 等所列廠商無隸屬關係。",
+    "privacyTitle": "隱私政策",
+    "privacyBody": "僅在徵得同意後使用隱私友好的分析工具。聯絡信箱僅用於回覆諮詢。",
+    "termsTitle": "使用條款",
+    "termsBody": "內容僅供資訊參考。購買前請向廠商核實價格與功能。",
+    "contactTitle": "聯絡我們",
+    "contactBody": "有問題或糾錯？請寄信至頁面所示地址。"
+  }
+}

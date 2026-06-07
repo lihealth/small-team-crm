@@ -1,0 +1,58 @@
+name: Daily news
+
+on:
+  schedule:
+    # 13:00 UTC ≈ 09:00 US Eastern — 2 CRM articles per day
+    - cron: "0 13 * * *"
+  workflow_dispatch:
+    inputs:
+      news_date:
+        description: "Publish date (YYYY-MM-DD, US Eastern calendar day)"
+        required: false
+        type: string
+      force:
+        description: "Regenerate even if date already has articles"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate daily news (DeepSeek)
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          DEEPSEEK_BASE_URL: ${{ secrets.DEEPSEEK_BASE_URL }}
+          NEWS_DATE: ${{ inputs.news_date }}
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force && '1' || '' }}
+        run: node scripts/generate-daily-news.mjs
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/news-articles-generated.json
+          if git diff --staged --quiet; then
+            echo "No news changes to commit."
+            exit 0
+          fi
+          git commit -m "$(cat <<'EOF'
+chore(news): daily auto-generated CRM articles
+
+EOF
+)"
+          git push
